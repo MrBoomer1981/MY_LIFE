@@ -109,6 +109,36 @@
       "width": 460,
       "height": 260,
       "color": "5"
+    },
+    {
+      "id": "os-architecture",
+      "type": "file",
+      "file": "10 Учёба/Архитектура вычислительных систем/Архитектура ОС, ядро и дистрибутивы Linux.md",
+      "x": 100,
+      "y": 1070,
+      "width": 420,
+      "height": 240,
+      "color": "6"
+    },
+    {
+      "id": "os-boot",
+      "type": "file",
+      "file": "10 Учёба/Архитектура вычислительных систем/Загрузка Linux — BIOS, UEFI, GRUB и initramfs.md",
+      "x": 655,
+      "y": 1070,
+      "width": 420,
+      "height": 240,
+      "color": "6"
+    },
+    {
+      "id": "os-systemd",
+      "type": "file",
+      "file": "10 Учёба/Архитектура вычислительных систем/Инициализация Linux, systemd и журнал.md",
+      "x": 1210,
+      "y": 1070,
+      "width": 420,
+      "height": 240,
+      "color": "6"
     }
   ],
   "edges": [
@@ -207,6 +237,38 @@
       "fromSide": "right",
       "toSide": "left",
       "label": "хранение по сети"
+    },
+    {
+      "id": "topic-1-os-architecture",
+      "fromNode": "topic-1",
+      "fromSide": "bottom",
+      "toNode": "os-architecture",
+      "toSide": "left",
+      "label": "операционные системы"
+    },
+    {
+      "id": "os-architecture-os-boot",
+      "fromNode": "os-architecture",
+      "fromSide": "right",
+      "toNode": "os-boot",
+      "toSide": "left",
+      "label": "запуск ядра"
+    },
+    {
+      "id": "os-boot-os-systemd",
+      "fromNode": "os-boot",
+      "fromSide": "right",
+      "toNode": "os-systemd",
+      "toSide": "left",
+      "label": "переход к инициализации"
+    },
+    {
+      "id": "storage-expanded-2-os-boot",
+      "fromNode": "storage-expanded-2",
+      "fromSide": "bottom",
+      "toNode": "os-boot",
+      "toSide": "top",
+      "label": "корень на LVM"
     }
   ]
 }
