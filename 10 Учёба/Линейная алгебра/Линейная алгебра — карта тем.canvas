@@ -30,14 +30,15 @@
 		{"id":"t20","type":"file","file":"10 Учёба/Линейная алгебра/Сумма, пересечение и теорема Грассмана.md","x":1920,"y":1320,"width":560,"height":170},
 		{"id":"t21","type":"file","file":"10 Учёба/Линейная алгебра/Прямые суммы и дополнения подпространств.md","x":1920,"y":1540,"width":560,"height":170},
 		{"id":"t22","type":"file","file":"10 Учёба/Линейная алгебра/Проекции и проекторы.md","x":1920,"y":1760,"width":560,"height":170},
-		{"id":"theme_group_4","type":"group","x":2540,"y":-70,"width":600,"height":1190,"label":"Другие темы курса"},
+		{"id":"theme_group_4","type":"group","x":2540,"y":-70,"width":600,"height":1410,"label":"Другие темы курса"},
 		{"id":"lect2026_1","type":"file","file":"10 Учёба/Линейная алгебра/Модули над кольцами.md","x":2560,"y":0,"width":560,"height":170},
 		{"id":"lect2026_2","type":"file","file":"10 Учёба/Линейная алгебра/Линейные многообразия.md","x":2560,"y":220,"width":560,"height":170},
 		{"id":"lect2026_3","type":"file","file":"10 Учёба/Линейная алгебра/Линейные формы и сопряжённое пространство.md","x":2560,"y":440,"width":560,"height":170},
 		{"id":"lect2026_4","type":"file","file":"10 Учёба/Линейная алгебра/Замена базиса и преобразование координат.md","x":2560,"y":660,"width":560,"height":170},
 		{"id":"theme_group_5","type":"group","x":3180,"y":-70,"width":600,"height":310,"label":"Обозначения"},
 		{"id":"t23","type":"file","file":"10 Учёба/Линейная алгебра/Обозначения и уточнения в линейной алгебре.md","x":3200,"y":0,"width":560,"height":170},
-		{"id":"tensor20261117","type":"file","file":"10 Учёба/Линейная алгебра/Тензоры и закон преобразования компонент.md","x":2560,"y":880,"width":560,"height":170}
+		{"id":"tensor20261117","type":"file","file":"10 Учёба/Линейная алгебра/Тензоры и закон преобразования компонент.md","x":2560,"y":880,"width":560,"height":170},
+		{"id":"operator_polynomials","type":"file","file":"10 Учёба/Линейная алгебра/Многочлены от оператора и минимальный многочлен.md","x":2560,"y":1100,"width":560,"height":170}
 	],
 	"edges":[
 		{"id":"e0_1","fromNode":"t0","toNode":"t1","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"аксиомы"},
@@ -70,6 +71,9 @@
 		{"id":"lect2026_edge5","fromNode":"lect2026_3","fromSide":"right","toNode":"lect2026_4","toSide":"left"},
 		{"id":"lect2026_edge6","fromNode":"lect2026_2","fromSide":"right","toNode":"t12","toSide":"left"},
 		{"id":"lect2026_edge7","fromNode":"lect2026_1","fromSide":"right","toNode":"t19","toSide":"left"},
-		{"id":"tensor_basis20261117","fromNode":"lect2026_4","toNode":"tensor20261117","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"общий закон компонент"}
+		{"id":"tensor_basis20261117","fromNode":"lect2026_4","toNode":"tensor20261117","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"общий закон компонент"},
+		{"id":"t17_to_operator_polynomials","fromNode":"t17","fromSide":"right","toNode":"operator_polynomials","toSide":"left"},
+		{"id":"polynomial_ideals_to_operator_polynomials","fromNode":"polynomial_ideals","fromSide":"right","toNode":"operator_polynomials","toSide":"left"},
+		{"id":"t22_to_operator_polynomials","fromNode":"t22","fromSide":"right","toNode":"operator_polynomials","toSide":"left"}
 	]
 }
