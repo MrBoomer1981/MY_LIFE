@@ -1,3 +1,10 @@
+---
+id: "5e7dd392-3415-42c0-b4b6-2e3295786f3f"
+schema_version: 1
+type: "overview"
+overview_scope: "course"
+discipline: "Python"
+---
 # Python
 
 [[Учёба]]

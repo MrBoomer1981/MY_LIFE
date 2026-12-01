@@ -1,7 +1,9 @@
 ---
-тип: теория
-направление: Алгоритмы и C
-создано: 2026-11-02
+type: theory
+discipline: Алгоритмы и C
+created: 2026-11-02
+id: "dac6ce11-3faa-47ec-91e8-2b0d6ebc39d7"
+schema_version: 1
 ---
 
 [[Алгоритмы и C]]

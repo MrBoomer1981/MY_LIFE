@@ -1,7 +1,9 @@
 ---
-тип: обзор
-направление: Python
-создано: 2026-10-31
+type: overview
+discipline: Python
+created: 2026-10-31
+id: "5a13be5b-4a5f-41ab-a261-4793c7d0e84a"
+schema_version: 1
 ---
 
 [[Python]]

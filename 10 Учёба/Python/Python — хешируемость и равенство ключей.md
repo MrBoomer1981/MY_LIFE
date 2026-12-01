@@ -1,7 +1,9 @@
 ---
-тип: теория
-направление: Python
-создано: 2026-11-01
+type: theory
+discipline: Python
+created: 2026-11-01
+id: "c03834e3-c219-49e8-910e-27da01f16171"
+schema_version: 1
 ---
 
 [[Python]]

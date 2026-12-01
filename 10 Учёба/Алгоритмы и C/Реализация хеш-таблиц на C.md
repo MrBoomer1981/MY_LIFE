@@ -1,3 +1,9 @@
+---
+id: "5b05e3f5-0c0e-47cf-9aa4-cfd29331965c"
+schema_version: 1
+type: "theory"
+discipline: "Алгоритмы и C"
+---
 # Реализация хеш-таблиц на C
 
 [[Алгоритмы и C]]

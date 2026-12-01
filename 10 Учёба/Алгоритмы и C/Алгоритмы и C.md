@@ -1,3 +1,10 @@
+---
+id: "6fc9b0e4-600d-4e6f-92a7-193d6e05b2a6"
+schema_version: 1
+type: "overview"
+overview_scope: "course"
+discipline: "Алгоритмы и C"
+---
 # Алгоритмы и C
 
 [[Учёба]]
