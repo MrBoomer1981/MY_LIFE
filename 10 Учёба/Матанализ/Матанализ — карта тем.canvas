@@ -194,6 +194,42 @@
       "y": 780,
       "width": 350,
       "height": 240
+    },
+    {
+      "id": "hyperbolic-functions",
+      "type": "file",
+      "file": "10 Учёба/Матанализ/Гиперболические функции.md",
+      "x": 1460,
+      "y": 100,
+      "width": 465,
+      "height": 255
+    },
+    {
+      "id": "bolzano-cauchy",
+      "type": "file",
+      "file": "10 Учёба/Матанализ/Теоремы Больцано–Коши.md",
+      "x": 2940,
+      "y": 120,
+      "width": 465,
+      "height": 255
+    },
+    {
+      "id": "function-discontinuities",
+      "type": "file",
+      "file": "10 Учёба/Матанализ/Точки разрыва.md",
+      "x": 2940,
+      "y": 450,
+      "width": 465,
+      "height": 255
+    },
+    {
+      "id": "uniform-continuity",
+      "type": "file",
+      "file": "10 Учёба/Матанализ/Равномерная непрерывность.md",
+      "x": 2940,
+      "y": 780,
+      "width": 465,
+      "height": 255
     }
   ],
   "edges": [
@@ -337,6 +373,51 @@
       "toNode": "integrals-1",
       "toSide": "left",
       "label": "Первообразная и накопление"
+    },
+    {
+      "id": "e-to-hyperbolic-functions",
+      "fromNode": "topic-4",
+      "fromSide": "right",
+      "toNode": "hyperbolic-functions",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "представление через экспоненты"
+    },
+    {
+      "id": "continuity-to-bolzano-cauchy",
+      "fromNode": "matan-20261113-1",
+      "fromSide": "right",
+      "toNode": "bolzano-cauchy",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "непрерывность на отрезке"
+    },
+    {
+      "id": "continuity-to-discontinuities",
+      "fromNode": "matan-20261113-1",
+      "fromSide": "right",
+      "toNode": "function-discontinuities",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "односторонние пределы"
+    },
+    {
+      "id": "continuity-to-uniform-continuity",
+      "fromNode": "matan-20261113-1",
+      "fromSide": "right",
+      "toNode": "uniform-continuity",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "одна δ для всех пар"
+    },
+    {
+      "id": "continuity-to-compact-image",
+      "fromNode": "matan-20261113-1",
+      "fromSide": "bottom",
+      "toNode": "matan-detail-5",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "открытые прообразы и покрытия"
     }
   ]
 }
