@@ -59,6 +59,7 @@
 		{"id":"e025","fromNode":"t24","fromSide":"bottom","toNode":"t25","toSide":"top"},
 		{"id":"pol-from-t09","fromNode":"t09","fromSide":"right","toNode":"bool-pol","toSide":"left"},
 		{"id":"pol-from-t01","fromNode":"t01","fromSide":"right","toNode":"bool-pol","toSide":"left"},
-		{"id":"bool-pol-to-multi-valued-logic","fromNode":"bool-pol","fromSide":"right","toNode":"multi-valued-logic","toSide":"left"}
+		{"id":"bool-pol-to-multi-valued-logic","fromNode":"bool-pol","fromSide":"right","toNode":"multi-valued-logic","toSide":"left"},
+		{"id":"026519cfb8949da1","fromNode":"t06","fromSide":"top","toNode":"multi-valued-logic","toSide":"top","label":"Многозначный аналог СДНФ"}
 	]
 }
