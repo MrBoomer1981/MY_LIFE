@@ -39,7 +39,9 @@
 		{"id":"t23","type":"file","file":"10 Учёба/Линейная алгебра/Обозначения и уточнения в линейной алгебре.md","x":3200,"y":0,"width":560,"height":170},
 		{"id":"tensor20261117","type":"file","file":"10 Учёба/Линейная алгебра/Тензоры и закон преобразования компонент.md","x":2560,"y":880,"width":560,"height":170},
 		{"id":"operator_polynomials","type":"file","file":"10 Учёба/Линейная алгебра/Многочлены от оператора и минимальный многочлен.md","x":2560,"y":1100,"width":560,"height":170},
-		{"id":"characteristic_polynomial","type":"file","file":"10 Учёба/Линейная алгебра/Характеристический многочлен и теорема Гамильтона–Кэли.md","x":2560,"y":1320,"width":560,"height":170}
+		{"id":"characteristic_polynomial","type":"file","file":"10 Учёба/Линейная алгебра/Характеристический многочлен и теорема Гамильтона–Кэли.md","x":2560,"y":1320,"width":560,"height":170},
+		{"id":"0cce0ce3eff247da","type":"file","file":"10 Учёба/Линейная алгебра/Инвариантные подпространства, собственные векторы и диагонализация.md","x":3880,"y":1320,"width":560,"height":170},
+		{"id":"eea50c5c16e94372","type":"file","file":"10 Учёба/Линейная алгебра/Корневые подпространства и спектральное разложение.md","x":3880,"y":1580,"width":560,"height":170}
 	],
 	"edges":[
 		{"id":"e0_1","fromNode":"t0","toNode":"t1","fromSide":"bottom","toSide":"top","toEnd":"arrow","label":"аксиомы"},
@@ -76,6 +78,9 @@
 		{"id":"t17_to_operator_polynomials","fromNode":"t17","fromSide":"right","toNode":"operator_polynomials","toSide":"left"},
 		{"id":"polynomial_ideals_to_operator_polynomials","fromNode":"polynomial_ideals","fromSide":"right","toNode":"operator_polynomials","toSide":"left"},
 		{"id":"t22_to_operator_polynomials","fromNode":"t22","fromSide":"right","toNode":"operator_polynomials","toSide":"left"},
-		{"id":"operator_to_characteristic_polynomial","fromNode":"operator_polynomials","fromSide":"bottom","toNode":"characteristic_polynomial","toSide":"top","toEnd":"arrow","label":"характеристический многочлен аннулирует оператор"}
+		{"id":"operator_to_characteristic_polynomial","fromNode":"operator_polynomials","fromSide":"bottom","toNode":"characteristic_polynomial","toSide":"top","toEnd":"arrow","label":"характеристический многочлен аннулирует оператор"},
+		{"id":"bcf3620a902c4797","fromNode":"characteristic_polynomial","fromSide":"right","toNode":"0cce0ce3eff247da","toSide":"left","label":"корни и собственные значения"},
+		{"id":"1d7572e6c2fb4ee0","fromNode":"0cce0ce3eff247da","fromSide":"bottom","toNode":"eea50c5c16e94372","toSide":"top","label":"разложение по собственным подпространствам"},
+		{"id":"018dad7e74824bd1","fromNode":"operator_polynomials","fromSide":"right","toNode":"eea50c5c16e94372","toSide":"left","label":"разложение по ядрам множителей"}
 	]
 }
