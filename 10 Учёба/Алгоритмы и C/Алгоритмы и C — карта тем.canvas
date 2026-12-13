@@ -159,6 +159,36 @@
       "width": 560,
       "height": 320,
       "color": "5"
+    },
+    {
+      "id": "bd4de38195818312",
+      "type": "file",
+      "file": "10 Учёба/Алгоритмы и C/Разделяй и властвуй — рекуррентности и методы оценки.md",
+      "x": 650,
+      "y": 2470,
+      "width": 560,
+      "height": 320,
+      "color": "5"
+    },
+    {
+      "id": "e72be34bd41c981f",
+      "type": "file",
+      "file": "10 Учёба/Алгоритмы и C/Блочное умножение матриц и метод Штрассена.md",
+      "x": 310,
+      "y": 2890,
+      "width": 560,
+      "height": 320,
+      "color": "5"
+    },
+    {
+      "id": "9000066bd2eae35e",
+      "type": "file",
+      "file": "10 Учёба/Алгоритмы и C/Умножение целых чисел — алгоритм Карацубы.md",
+      "x": 990,
+      "y": 2890,
+      "width": 560,
+      "height": 320,
+      "color": "5"
     }
   ],
   "edges": [
@@ -305,6 +335,38 @@
       "fromSide": "bottom",
       "toSide": "top",
       "label": "число вариантов"
+    },
+    {
+      "id": "482a0b0aa673af44",
+      "fromNode": "lect7to11-3",
+      "toNode": "bd4de38195818312",
+      "fromSide": "bottom",
+      "toSide": "left",
+      "label": "одна ветвь рекурсии"
+    },
+    {
+      "id": "ad7d10041ce42e38",
+      "fromNode": "lect7to11-4",
+      "toNode": "bd4de38195818312",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "размеры частей и стоимость"
+    },
+    {
+      "id": "3410c62c4e7a83df",
+      "fromNode": "bd4de38195818312",
+      "toNode": "e72be34bd41c981f",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "восемь или семь произведений"
+    },
+    {
+      "id": "049e0cdfce2119a5",
+      "fromNode": "bd4de38195818312",
+      "toNode": "9000066bd2eae35e",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "три произведения половин"
     }
   ]
 }
