@@ -230,6 +230,24 @@
       "y": 780,
       "width": 465,
       "height": 255
+    },
+    {
+      "id": "316a215d72284aaf",
+      "type": "file",
+      "x": 3690,
+      "y": 305,
+      "width": 530,
+      "height": 290,
+      "file": "10 Учёба/Матанализ/Монотонные функции и непрерывность обратной функции.md"
+    },
+    {
+      "id": "be4ef49e0e9a4298",
+      "type": "file",
+      "x": 2100,
+      "y": 1090,
+      "width": 530,
+      "height": 290,
+      "file": "10 Учёба/Матанализ/Производная и дифференциал.md"
     }
   ],
   "edges": [
@@ -418,6 +436,33 @@
       "toSide": "right",
       "toEnd": "arrow",
       "label": "открытые прообразы и покрытия"
+    },
+    {
+      "id": "6cfacda47270479b",
+      "fromNode": "bolzano-cauchy",
+      "fromSide": "right",
+      "toNode": "316a215d72284aaf",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "промежуточные значения"
+    },
+    {
+      "id": "34538cf478c448f8",
+      "fromNode": "function-discontinuities",
+      "fromSide": "right",
+      "toNode": "316a215d72284aaf",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "скачки"
+    },
+    {
+      "id": "24d2f7dbf1ca4303",
+      "fromNode": "matan-20261113-1",
+      "fromSide": "bottom",
+      "toNode": "be4ef49e0e9a4298",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "приращение функции"
     }
   ]
 }
