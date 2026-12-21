@@ -248,6 +248,33 @@
       "width": 530,
       "height": 290,
       "file": "10 Учёба/Матанализ/Производная и дифференциал.md"
+    },
+    {
+      "id": "2b1f2a1b7ec54af8",
+      "type": "file",
+      "file": "10 Учёба/Матанализ/Теоремы Ферма, Ролля, Коши и Лагранжа.md",
+      "x": 2100,
+      "y": 1530,
+      "width": 530,
+      "height": 290
+    },
+    {
+      "id": "2f4252c0be7a42f7",
+      "type": "file",
+      "file": "10 Учёба/Матанализ/Дарбу и признаки монотонности.md",
+      "x": 2760,
+      "y": 1530,
+      "width": 530,
+      "height": 290
+    },
+    {
+      "id": "a34288f60fb24e34",
+      "type": "file",
+      "file": "10 Учёба/Матанализ/Правило Лопиталя.md",
+      "x": 2100,
+      "y": 1960,
+      "width": 530,
+      "height": 290
     }
   ],
   "edges": [
@@ -463,6 +490,30 @@
       "toSide": "top",
       "toEnd": "arrow",
       "label": "приращение функции"
+    },
+    {
+      "id": "a516a5cabc75403b",
+      "fromNode": "be4ef49e0e9a4298",
+      "fromSide": "bottom",
+      "toNode": "2b1f2a1b7ec54af8",
+      "toSide": "top",
+      "label": "локальные экстремумы и наклоны"
+    },
+    {
+      "id": "83cfa3bab5c94e41",
+      "fromNode": "2b1f2a1b7ec54af8",
+      "fromSide": "right",
+      "toNode": "2f4252c0be7a42f7",
+      "toSide": "left",
+      "label": "знак производной"
+    },
+    {
+      "id": "dc3d2872c1504b66",
+      "fromNode": "2b1f2a1b7ec54af8",
+      "fromSide": "bottom",
+      "toNode": "a34288f60fb24e34",
+      "toSide": "top",
+      "label": "теорема Коши"
     }
   ]
 }
